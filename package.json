@@ -1,0 +1,6 @@
+{
+  "name": "mcpizza-demo-app",
+  "version": "1.4.2",
+  "private": true,
+  "type": "module"
+}
