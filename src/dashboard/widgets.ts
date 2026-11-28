@@ -11,7 +11,8 @@ function renderWidget(widget: Widget, data: WidgetData): string {
  * Accounts created before layouts existed have no `widgets` array yet.
  */
 function renderWidgets(layout: Layout, data: WidgetData): string[] {
-  return layout.widgets.map((widget) => renderWidget(widget, data));
+  const widgets = layout.widgets ?? [];
+  return widgets.map((widget) => renderWidget(widget, data));
 }
 
 export async function renderDashboard(_request: Request, context: RequestContext): Promise<Response> {
